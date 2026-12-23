@@ -21,3 +21,22 @@ Round robin.
 
 - What data structures do I need to implement my scheduler? What information do I need to keep track of?
 
+
+### December 23
+
+- Starting to write some code today. Creating the task_t struct that holds the state of the struct, a function pointer to the piece of code being run, the priority of the task.
+
+#### Questions
+
+- How should the scheduler keep track of how many tasks are running?
+
+- How does the scheduler switch between tasks?
+
+- How does the scheduler resume where it left off in the preempted task?
+
+
+
+
+
+
+
