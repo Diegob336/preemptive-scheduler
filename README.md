@@ -9,10 +9,10 @@
 ### December 22
 - Before starting to write any code, I need to give myself the necessary background information.
 
-- Reading up on what a preemptive scheudler is and the different scheduling policies like First Come First Serve, Shortest job to completion,
+- Reading up on what a preemptive scheduler is and the different scheduling policies like First Come First Serve, Shortest job to completion,
 Round robin.
 
-- Given my embedded background, my scheudler will prioritize resposnvieness as Real time systems need to quickly handle events. Given that I need to look into scheduling policies that are aptly suited for my real time needs. 
+- Given my embedded background, my scheduler will prioritize responsiveness as Real time systems need to quickly handle events. Given that I need to look into scheduling policies that are aptly suited for my real time needs. 
 
 - The scheduling policy most rtos' use is fixed-priority preemptive scheduling. In cases where tasks have the same priority they take turns executing in a round robin fashion.
 
@@ -26,6 +26,12 @@ Round robin.
 
 - Starting to write some code today. Creating the task_t struct that holds the state of the struct, a function pointer to the piece of code being run, the priority of the task.
 
+- Making a simple state Machine to lay out the logic.
+
+![Architecture Diagram](images/scheduler-state-machine.svg)
+
+- Simple Diagram showing the general flow of the scheduler. It tackles the highest priority first, if nothing with a higher priority interrupts it, it runs till completion. If tasks have the same priority, the scheduler rotates between them. If a higher priority task shows up, it will preempt the currently running task and run until completion, assuming nothing with a even higher priority shows up.
+
 #### Questions
 
 - How should the scheduler keep track of how many tasks are running?
@@ -33,6 +39,9 @@ Round robin.
 - How does the scheduler switch between tasks?
 
 - How does the scheduler resume where it left off in the preempted task?
+
+- Do the higher priority tasks get run to completion?
+    - I belvieve they do which is why they should be short.
 
 
 

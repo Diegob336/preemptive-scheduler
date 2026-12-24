@@ -13,7 +13,6 @@ typedef struct {
     state_t state;
     uint8_t priority;
     function_ptr function;
-
 } task_t;
 
 void* test_function(void* dummy) {
