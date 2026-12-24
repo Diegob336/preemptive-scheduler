@@ -43,6 +43,12 @@ Round robin.
 - Do the higher priority tasks get run to completion?
     - I belvieve they do which is why they should be short.
 
+### December 24
+
+- Today we will work on actually coding something up.
+
+
+
 
 
 
