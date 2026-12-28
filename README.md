@@ -47,9 +47,21 @@ Round robin.
 
 - Today we will work on actually coding something up.
 
+- Everytime a task is added, the scheduler should check whether the newly added task has a higher priority than the currently running task. 
 
+### December 25
 
+- Okay so didn't end up coding up anything, can't expect too much on the holidays :)
 
+- Will be locked in after
+
+- Doing some light reading on process control blocks and continue to think on how I want to attack this scheduler.
+
+### December 27
+
+- Reading FREErtos' documentation to better understand how they execute context switching. 
+
+- Writing my own queue implementation to be used for the ready queue.
 
 
 
