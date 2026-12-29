@@ -22,9 +22,6 @@ typedef struct {
     RegisterContext_t context;
 } task_t;
 
-task_t task_list[100];
-
-
 // wriitng some function protoypes to map out what the scheduler should do
 
 void context_switch();

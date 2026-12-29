@@ -63,6 +63,11 @@ Round robin.
 
 - Writing my own queue implementation to be used for the ready queue.
 
+### December 28
+
+- Didn't have much time to work today but I set up GTest
+
+
 
 
 
