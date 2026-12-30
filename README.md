@@ -67,6 +67,12 @@ Round robin.
 
 - Didn't have much time to work today but I set up GTest
 
+### December 29
+
+- My pc that I shipped from californian arrived and spent way too much time setting up my enviroment and getting into the weeds of Neovim.
+- Wrote some unit tests and in running them I realized that I implemented my queue incorrectly. Looking back I have no idea what I was doing, guess I forgot how a queue worked :(.
+- Will fix it next time.
+
 
 
 

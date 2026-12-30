@@ -18,11 +18,16 @@ bool enqueue(Queue_t* queue, task_t* task) {
         return false;;
     }
 
-    queue->array[queue->size++] = task;
+    queue->array[queue->size] = task;
+    queue->size = (queue->size + 1) % queue->capacity;
 
     return true;
 
 }
+
+// Todo
+// Fix queue implemtation to use circular array
+//
 
 task_t* dequeue(Queue_t* queue) {
 

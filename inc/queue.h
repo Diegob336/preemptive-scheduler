@@ -9,6 +9,7 @@ typedef struct {
     task_t* array[NUM_OF_TASKS];
     size_t capacity;
     size_t size;
+    size_t read;
 } Queue_t;
 
 bool initialize_queue(Queue_t* queue, size_t capacity);
