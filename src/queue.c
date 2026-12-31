@@ -8,6 +8,7 @@ bool initialize_queue(Queue_t* queue, size_t capacity) {
 
     queue->capacity = capacity;
     queue->size = 0;
+    queue->readIndex = 0;
 
     return true;
 }
@@ -18,11 +19,13 @@ bool enqueue(Queue_t* queue, task_t* task) {
         return false;;
     }
 
-    queue->array[queue->size] = task;
-    queue->size = (queue->size + 1) % queue->capacity;
+    size_t index = (queue->readIndex + queue->size) % queue->capacity;
+
+    queue->array[index] = task;
+
+    queue->size++;
 
     return true;
-
 }
 
 // Todo
@@ -35,7 +38,12 @@ task_t* dequeue(Queue_t* queue) {
         return NULL;
     }
 
-    return queue->array[--queue->size];
+    task_t* result = queue->array[queue->readIndex];
+
+    queue->readIndex = (queue->readIndex + 1) % queue->capacity;
+    queue->size--;
+
+    return result;
 }
 
 task_t* peek(Queue_t* queue) {
@@ -46,7 +54,7 @@ task_t* peek(Queue_t* queue) {
 
     size_t index = queue->size;
 
-    return queue->array[--index];
+    return queue->array[queue->readIndex];
 
 }
 
@@ -57,7 +65,6 @@ bool isEmpty(Queue_t* queue) {
     } 
 
     return queue->size == 0;
-
 }
 
 
